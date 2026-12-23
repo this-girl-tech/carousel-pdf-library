@@ -1,26 +1,35 @@
 # Carousel PDF Library
 
-Downloadable PDFs of beginner-friendly tech carousels by **this.girl.tech**.
+My Instagram carousels as free PDFs. Click one to view or download it.
 
-These are designed to make tech concepts easier to understand and revisit. Each PDF contains the slides from a carousel posted on Instagram.
+## Backend
 
-## Browse the PDFs
+- [Backend frameworks explained, part 1](backend/Backend%20frameworks%20Explained%20part1.pdf)
+- [Backend frameworks explained, part 2](backend/Backend%20frameworks%20Explained%20part2.pdf)
+- [How to read the network tab](backend/How-to-read-a-network-tab.pdf)
+- [Things that look similar in backend engineering](backend/Things-that-look-similar-in-backend-engineering.pdf)
 
-PDFs are organized by topic. Open a folder and select a PDF to view or download it.
+## Frontend
 
-- `software-engineering/`
-- `networking/`
-- `system-design/`
+- [20 APIs](frontend/20-APIS.pdf)
+- [React rendering](frontend/React-rendering.pdf)
 
-More topics will be added over time.
+## Networking
 
-## About
+- [50 networking concepts](networking/50%20networking%20concepts.pdf)
 
-Follow along for simple tech explanations:
+## Software engineering
 
-- Instagram: [@this.girl.tech](https://www.instagram.com/this.girl.tech/)
-- GitHub: [this-girl-tech](https://github.com/this-girl-tech)
+- [10 software misconceptions](software-engineering/10-software-misconceptions.pdf)
+- [3 ways to understand a codebase](software-engineering/3-ways-to-understand-codebase.pdf)
+- [Experiments every dev should try](software-engineering/Experiments-every-dev-should-try.pdf)
+- [Software architecture patterns](software-engineering/software%20architecture%20patterns.pdf)
+
+## More
+
+- [Reels PDF Vault](https://github.com/this-girl-tech/reels-pdf-vault): 40 one-topic cheat sheets
+- [Git Rescue](https://github.com/this-girl-tech/git-rescue): fix your Git mistakes, and practise them safely
 
 ## Sharing
 
-You’re welcome to download these PDFs for personal learning. If you share them, please credit **this.girl.tech** and link to the original repository. Please don’t edit or repost the material as your own.
+Download these for personal learning. If you share them, please credit [@this.girl.tech](https://www.instagram.com/this.girl.tech/) and link here. Please don't edit or repost them as your own.
